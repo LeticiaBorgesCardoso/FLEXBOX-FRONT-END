@@ -1,0 +1,42 @@
+body {
+    margin: 0;
+    font-family: 'Fredoka', sans-serif;
+}
+
+header {
+    text-align: center;
+    padding: 30px;
+}
+
+h1 {
+    font-size: 40px;
+}
+
+.container1{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.caixa{
+    width:150px;
+    height:150px;
+    background-color:lightblue;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    border-radius:10px;
+}
+
+/* agora repete o container */ 
+
+.container2{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-top: 40px;
+}
